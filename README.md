@@ -1,5 +1,5 @@
 DevOps Capstone Project: E-commerce
-Microservices Platform (Individual Project)
+Microservices Platform (Rohit Prabhune Individual Project)
 
 Project Type
 This is an individual capstone project. Each student must independently implement the DevOps
